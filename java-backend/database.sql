@@ -1,0 +1,8 @@
+CREATE DATABASE BankaDB;
+USE BankaDB;
+
+CREATE TABLE Musteriler (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    ad_soyad VARCHAR(100),
+    bakiye DECIMAL(10, 2)
+);
